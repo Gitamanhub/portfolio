@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman Kumar | Portfolio</title>
+  <!-- External CSS link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Hero Section ===== -->
+  <header class="hero">
+    <div class="container">
+      <img src="aman1.jpeg" alt="Aman Kumar" class="profile-pic">
+      <h1>Hi, I'm <span>Aman Kumar</span></h1>
+      <p>Software Engineering Student | Data Analyst | Web Developer</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </header>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+       I am a Software Engineering graduate from Sindh Madressatul Islam University, originally from Tharparkar. 
+I have hands-on experience in data analysis, frontend development, and community-driven projects. 
+I am passionate about building solutions that create real social impact and bridge the digital gap in underserved areas.
+
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="section bg-light">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML, CSS, JavaScript</li>
+        <li>Data Analysis (Python, Excel)</li>
+        <li>Frontend Development</li>
+        <li>Event & Project Management</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects section adapted for Aman Kumar's CV
+     Responsive, accessible HTML + CSS for embedding in your portfolio/CV site.
+     Edit the links and images as needed.
+-->
+<section id="projects" class="projects-section">
+  <div class="projects-container">
+    <h2 class="section-title">Projects</h2>
+
+    <p class="section-sub">Selected work from my university and startup projects — focused on UI/UX, front-end development, and data visualization.</p>
+
+    <div class="projects-grid">
+
+      <!-- Connect Care -->
+      <article class="project-card" aria-labelledby="proj1-title">
+        <div class="project-meta">Startup • Research, UI/UX, Business Analysis</div>
+        <h3 id="proj1-title">Connect Care</h3>
+        <p class="project-desc">A prototype platform to improve healthcare access in remote Sindh areas by connecting users to local services and basic telehealth workflows.</p>
+        <ul class="project-features">
+          <li>Role: Product designer & business analyst — created user flows and low-fidelity prototypes in Figma.</li>
+          <li>Highlights: Designed the onboarding flow for community health workers and a simple service-request UI.</li>
+          <li>Tech: Figma, HTML, CSS (prototype), research & stakeholder interviews.</li>
+        </ul>
+      </article>
+
+      <!-- HRM System -->
+      <article class="project-card" aria-labelledby="proj2-title">
+        <div class="project-meta">University / Company Work • Full-stack</div>
+        <h3 id="proj2-title">HRM System</h3>
+        <p class="project-desc">Human Resource Management system for employee records, attendance, and payroll — focused on straightforward UX for non-technical users.</p>
+        <ul class="project-features">
+          <li>Role: Front-end developer & UI/UX — built responsive interfaces and forms for employee management.</li>
+          <li>Highlights: Implemented form validation, responsive tables, and a simple search/filter for employee data.</li>
+          <li>Tech: PHP, MySQL, HTML, CSS, basic JavaScript.</li>
+        </ul>
+      </article>
+
+      <!-- NB Website -->
+      <article class="project-card" aria-labelledby="proj3-title">
+        <div class="project-meta">Freelance • Front-end</div>
+        <h3 id="proj3-title">NB — Brand Website</h3>
+        <p class="project-desc">Responsive marketing website for a local brand to showcase products and services with a focus on mobile-first design.</p>
+        <ul class="project-features">
+          <li>Role: Front-end developer — implemented pixel-perfect layouts and mobile compatibility.</li>
+          <li>Highlights: Improved mobile load performance and accessibility for product pages.</li>
+          <li>Tech: HTML, CSS, JavaScript, PHP (contact & backend integration).</li>
+        </ul>
+      </article>
+
+      <!-- Chart QA Project -->
+      <article class="project-card" aria-labelledby="proj4-title">
+        <div class="project-meta">Academic • Data Visualization & NLP</div>
+        <h3 id="proj4-title">Chart Question Answering</h3>
+        <p class="project-desc">University project that interprets financial charts and answers questions about trends and indicators.</p>
+        <ul class="project-features">
+          <li>Role: Front-end & demo lead — built interactive visualizations and UI for querying charts.</li>
+          <li>Highlights: Presented the project at a tech seminar and demonstrated chart-based Q&A workflows.</li>
+          <li>Tech: JavaScript (D3 / Chart.js), Python (data processing), basic NLP techniques.</li>
+        </ul>
+      </article>
+
+    </div>
+
+  <div class="Projects"> 
+  <a class="view-more" href="projects/food-app/index.html" aria-label="Food App Project">
+    🍔 Food App
+  </a>
+  <a class="view-more" href="projects/project2/index.html" aria-label="Portfolio Project">
+    💼 Portfolio
+  </a>
+  <a class="view-more" href="projects/websit - Copy/web.html" aria-label="E-commerce Project">
+    🛒 E-commerce
+  </a>
+</div>
+
+
+
+
+  <style>
+    /* Basic reset for the section */
+    .projects-section { padding: 48px 16px; background: #fafafa; color: #111; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .projects-container { max-width: 980px; margin: 0 auto; }
+    .section-title { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.4px; }
+    .section-sub { color: #444; margin: 0 0 20px; }
+
+    /* Grid */
+    .projects-grid { display: grid; grid-template-columns: repeat(1, 1fr); gap: 18px; }
+    @media (min-width: 700px) { .projects-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; } }
+    @media (min-width: 1100px) { .projects-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    /* Card */
+    .project-card { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 6px 18px rgba(15,15,15,0.06); transition: transform 220ms ease, box-shadow 220ms ease; border: 1px solid rgba(20,20,20,0.04); }
+    .project-card:hover { transform: translateY(-6px); box-shadow: 0 14px 34px rgba(15,15,15,0.08); }
+    .project-meta { font-size: 12px; color: #7a7a7a; margin-bottom: 6px; }
+    .project-desc { margin: 6px 0 10px; color: #333; }
+    .project-features { margin: 0; padding-left: 18px; color: #333; }
+    .project-features li { margin: 6px 0; font-size: 14px; }
+
+    /* Footer link */
+    .projects-footer { margin-top: 16px; display:flex; justify-content:flex-end; }
+    .view-more { text-decoration: none; font-weight: 600; padding: 8px 12px; background: transparent; border-radius:8px; border:1px solid rgba(0,0,0,0.06); }
+    .view-more:hover { transform: translateY(-2px); }
+  </style>
+</section>
+
+  <!-- ===== Resume Section ===== -->
+<section id="resume" class="section bg-light">
+  <div class="container">
+    <h2>Resume</h2>
+    <!-- Resume file should be named AmanCv.pdf -->
+    <a href="AmanCv.pdf" class="btn" target="_blank">View My Resume</a>
+  </div>
+</section>
+
+
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" placeholder="Your Message" required></textarea>
+  <button type="submit" class="btn">Send Message</button>
+</form>
+
+  <!-- ===== Footer ===== -->
+<footer class="footer">
+  <p>© 2025 Aman Kumar • Crafted with passion using HTML, CSS & JavaScript</p>
+
+  <div class="social">
+    <a href="https://www.linkedin.com/in/aman-kumar-97240a234" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Gitamanhub" target="_blank">GitHub</a>
+    <a href="mailto:amankumarlalwani@gmail.com">Email</a>
+  </div>
+</footer>
+
+
+  <!-- External JS link -->
+  <script src="script.js"></script>
+</body>
+</html>
